@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nabilla Kumala Putri — Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ░░ PROGRESS BAR ░░ -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- ░░ SIDE NAV (kiri vertikal) ░░ -->
+    <aside class="sidenav" id="sidenav">
+        <div class="sidenav-logo">
+            <svg width="38" height="38" viewBox="0 0 38 38">
+        <rect width="38" height="38" rx="10" fill="#1565c0"/>
+        <text x="19" y="25" text-anchor="middle" font-family="DM Serif Display" font-size="15" fill="white">NK</text>
+      </svg>
+        </div>
+        <nav class="sidenav-links">
+            <a href="#home" class="sn-link" data-label="Home">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            </a>
+            <a href="#tentang" class="sn-link" data-label="Tentang">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+            </a>
+            <a href="#keahlian" class="sn-link" data-label="Keahlian">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+            </a>
+            <a href="#pendidikan" class="sn-link" data-label="Pendidikan">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+            </a>
+            <a href="#pengalaman" class="sn-link" data-label="Pengalaman">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-2.18c.07-.44.18-.87.18-1.33C18 2.54 15.96.5 13.5.5c-1.32 0-2.46.56-3.29 1.45L9 3.17l-1.21-1.22C6.96 1.06 5.82.5 4.5.5 2.04.5 0 2.54 0 5c0 .46.11.89.18 1.33H0v2h20v-2zM0 19c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9H0v10z"/></svg>
+            </a>
+            <a href="#sertifikasi" class="sn-link" data-label="Sertifikasi">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2z"/></svg>
+            </a>
+            <a href="#kontak" class="sn-link" data-label="Kontak">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+        </nav>
+        <div class="sidenav-socials">
+            <a href="mailto:nabillakumalaputri@gmail.com" aria-label="Email">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+            <a href="https://instagram.com/nl.khz" target="_blank" aria-label="Instagram">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+        </div>
+    </aside>
+
+    <!-- ░░ MOBILE TOP NAV ░░ -->
+    <header class="topbar" id="topbar">
+        <div class="topbar-inner">
+            <span class="topbar-name">Nabilla K.P.</span>
+            <button class="mob-toggle" id="mobToggle">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#1565c0"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+      </button>
+        </div>
+        <div class="mob-menu" id="mobMenu">
+            <a href="#home">Home</a><a href="#tentang">Tentang</a>
+            <a href="#keahlian">Keahlian</a><a href="#pendidikan">Pendidikan</a>
+            <a href="#pengalaman">Pengalaman</a><a href="#sertifikasi">Sertifikasi</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+    </header>
+
+    <!-- ░░░░░░░░ MAIN CONTENT ░░░░░░░░ -->
+    <main class="main-content">
+
+        <!-- ══════ HERO: SPLIT LEFT PHOTO + RIGHT TEXT ══════ -->
+        <section id="home" class="hero-split">
+
+            <!-- LEFT: solid blue panel with photo -->
+            <div class="hero-panel">
+                <div class="panel-bg-pattern">
+                    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="hex" x="0" y="0" width="40" height="46" patternUnits="userSpaceOnUse">
+                <polygon points="20,2 38,12 38,34 20,44 2,34 2,12" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#hex)"/>
+          </svg>
+                </div>
+
+                <div class="photo-container">
+                    <div class="photo-frame-sq">
+                        <img src="assets/img/bila.jpeg" alt="Nabilla Kumala Putri" onerror="this.style.display='none';document.getElementById('pfb').style.display='flex'" />
+                        <div class="photo-fallback-sq" id="pfb">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                        </div>
+                    </div>
+                    <!-- name card bawah foto -->
+                    <div class="photo-namecard">
+                        <div class="pnc-name">Nabilla Kumala Putri</div>
+                        <div class="pnc-role">Manajemen Informatika · Polinema</div>
+                    </div>
+                </div>
+
+                <!-- decorative circles -->
+                <div class="deco-circle dc1"></div>
+                <div class="deco-circle dc2"></div>
+            </div>
+
+            <!-- RIGHT: text content -->
+            <div class="hero-info">
+                <div class="hero-tag" data-r>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg> Selamat Datang di Portfolio Saya
+                </div>
+                <h1 data-r data-d="1">
+                    Halo, Saya<br/>
+                    <span class="h1-accent">Nabilla</span><br/>
+                    <em>Kumala Putri</em>
+                </h1>
+                <p class="hero-tagline" data-r data-d="2">
+                    Mahasiswi <strong>Manajemen Informatika</strong> Politeknik Negeri Malang yang berkomitmen untuk terus berkembang di bidang <strong>desain grafis</strong>, <strong>multimedia</strong>, dan <strong>organisasi</strong>.
+                </p>
+
+                <div class="hero-pills" data-r data-d="3">
+                    <span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+            Polinema 2025
+          </span>
+                    <span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+            Digital Creative
+          </span>
+                    <span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9z"/></svg>
+            Kediri
+          </span>
+                </div>
+
+                <div class="hero-numbers" data-r data-d="4">
+                    <div class="hn-item">
+                        <span class="hn-n">5+</span>
+                        <span class="hn-l">Organisasi</span>
+                    </div>
+                    <div class="hn-divider"></div>
+                    <div class="hn-item">
+                        <span class="hn-n">3+</span>
+                        <span class="hn-l">Tahun Aktif</span>
+                    </div>
+                    <div class="hn-divider"></div>
+                    <div class="hn-item">
+                        <span class="hn-n">1</span>
+                        <span class="hn-l">Sertifikasi</span>
+                    </div>
+                </div>
+
+                <div class="hero-btns" data-r data-d="5">
+                    <a href="#pengalaman" class="btn-solid">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg> Lihat Pengalaman
+                    </a>
+                    <a href="#kontak" class="btn-line">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> Hubungi
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════ TENTANG ══════ -->
+        <section id="tentang" class="page-sec">
+            <div class="page-wrap">
+                <div class="sec-label" data-r>
+                    <div class="label-line"></div>
+                    <span>01</span>
+                    <div class="label-line"></div>
+                </div>
+                <h2 class="sec-h2" data-r data-d="1">Tentang <em>Saya</em></h2>
+
+                <!-- 3-column bento layout -->
+                <div class="bento-about">
+                    <div class="bento-bio" data-r>
+                        <div class="bento-tag">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12z"/></svg> Biografi
+                        </div>
+                        <p>Halo! Saya <strong>Nabilla Kumala Putri</strong>, mahasiswi <strong>Manajemen Informatika</strong> di Politeknik Negeri Malang (PSDKU Kediri). Berkomitmen pada pengembangan diri, aktif berorganisasi, dan memiliki ketertarikan mendalam
+                            pada <strong>desain grafis</strong> serta <strong>multimedia</strong>.</p>
+                        <p>Berpengalaman mengelola kegiatan kepanitiaan dan media sosial dengan komunikasi yang baik dan efektif.</p>
+                    </div>
+
+                    <div class="bento-photo-sm" data-r data-d="1">
+                        <img src="assets/img/bila.jpeg" alt="Nabilla Kumala Putri" />
+                        <div class="bento-photo-overlay">
+                            <span>@nl.khz</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-contacts" data-r data-d="2">
+                        <div class="bento-tag">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="#1565c0"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> Kontak
+                        </div>
+                        <div class="bc-list">
+                            <div class="bc-item">
+                                <div class="bc-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="#1565c0"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
+                                +62-858-5694-1876
+                            </div>
+                            <div class="bc-item">
+                                <div class="bc-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="#1565c0"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+                                nabillakumalaputri@gmail.com
+                            </div>
+                            <div class="bc-item">
+                                <div class="bc-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div>
+                                Jemekan, Ringinrejo, Kediri
+                            </div>
+                            <div class="bc-item">
+                                <div class="bc-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg></div>
+                                @nl.khz
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-quote" data-r data-d="3">
+                        <svg class="quote-mark" width="36" height="36" viewBox="0 0 24 24" fill="rgba(21,101,192,0.15)"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg>
+                        <p>"Kreativitas dan kolaborasi adalah kunci untuk menciptakan karya yang bermakna."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════ KEAHLIAN ══════ -->
+        <section id="keahlian" class="page-sec page-alt">
+            <div class="page-wrap">
+                <div class="sec-label" data-r>
+                    <div class="label-line"></div><span>02</span>
+                    <div class="label-line"></div>
+                </div>
+                <h2 class="sec-h2" data-r data-d="1">Skills &amp; <em>Keahlian</em></h2>
+
+                <div class="skills-mosaic">
+                    <!-- skill bar cards -->
+                    <div class="smosaic-bars" data-r>
+                        <h4>Soft Skills</h4>
+                        <div class="sbar-list">
+                            <div class="sbar-row">
+                                <div class="sbar-info"><span>Teamwork</span><span class="sbar-pct">92%</span></div>
+                                <div class="sbar-track">
+                                    <div class="sbar-fill" style="--w:92%"></div>
+                                </div>
+                            </div>
+                            <div class="sbar-row">
+                                <div class="sbar-info"><span>Komunikasi</span><span class="sbar-pct">88%</span></div>
+                                <div class="sbar-track">
+                                    <div class="sbar-fill" style="--w:88%"></div>
+                                </div>
+                            </div>
+                            <div class="sbar-row">
+                                <div class="sbar-info"><span>Organisasi</span><span class="sbar-pct">85%</span></div>
+                                <div class="sbar-track">
+                                    <div class="sbar-fill" style="--w:85%"></div>
+                                </div>
+                            </div>
+                            <div class="sbar-row">
+                                <div class="sbar-info"><span>Manajemen Acara</span><span class="sbar-pct">80%</span></div>
+                                <div class="sbar-track">
+                                    <div class="sbar-fill" style="--w:80%"></div>
+                                </div>
+                            </div>
+                            <div class="sbar-row">
+                                <div class="sbar-info"><span>Kreativitas</span><span class="sbar-pct">90%</span></div>
+                                <div class="sbar-track">
+                                    <div class="sbar-fill" style="--w:90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="smosaic-right">
+                        <div class="smosaic-tools" data-r data-d="1">
+                            <h4>Keahlian Utama Nabilla</h4>
+                            <div class="tool-chips">
+                                <div class="tc-chip tc-blue">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9z"/></svg> Graphic Design
+                                </div>
+                                <div class="tc-chip tc-navy">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 3L5 6.99h3V14h2V6.99h3L9 3zm7 14.01V10h-2v7.01h-3L15 21l4-3.99h-3z"/></svg> Photography
+                                </div>
+                                <div class="tc-chip tc-blue">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg> Multimedia
+                                </div>
+                                <div class="tc-chip tc-sky">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919z"/></svg> Social Media
+                                </div>
+                                <div class="tc-chip tc-navy">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-2.18c.07-.44.18-.87.18-1.33C18 2.54 15.96.5 13.5.5z"/></svg> Jurnalistik
+                                </div>
+                                <div class="tc-chip tc-sky">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2z"/></svg> Event Management
+                                </div>
+                                <div class="tc-chip tc-blue">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5z"/></svg> Kepanitiaan
+                                </div>
+                                <div class="tc-chip tc-sky">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12z"/></svg> Konten Kreatif
+                                </div>
+                                <div class="tc-chip tc-navy">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15c1.66 0 2.99-1.34 2.99-3S13.66 9 12 9s-3 1.34-3 3 1.34 3 3 3zm0-4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1z"/></svg> Digital Creative
+                                </div>
+                            </div>
+                        </div>
+                        <!-- focus area card -->
+                        <div class="skill-note-card" data-r data-d="2">
+                            <div class="snc-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+                            </div>
+                            <div>
+                                <div class="snc-title">Fokus Keahlian</div>
+                                <div class="snc-desc">Desain Grafis, Fotografi &amp; Multimedia — spesialisasi di bidang kreatif visual dan produksi konten digital.</div>
+                            </div>
+                        </div>
+                    </div>
+        </section>
+
+        <!-- ══════ PENDIDIKAN ══════ -->
+        <section id="pendidikan" class="page-sec">
+            <div class="page-wrap">
+                <div class="sec-label" data-r>
+                    <div class="label-line"></div><span>03</span>
+                    <div class="label-line"></div>
+                </div>
+                <h2 class="sec-h2" data-r data-d="1">Riwayat <em>Pendidikan</em></h2>
+
+                <!-- Horizontal stepper -->
+                <div class="edu-stepper">
+                    <div class="edu-step" data-r>
+                        <div class="step-header">
+                            <div class="step-num">01</div>
+                            <div class="step-connector"></div>
+                        </div>
+                        <div class="step-body">
+                            <div class="step-year">2019 – 2022</div>
+                            <h3>MTsN 5 Kediri</h3>
+                            <p>Madrasah Tsanawiyah Negeri. Aktif dalam KIR dan PMR.</p>
+                            <div class="step-tags"><span>KIR</span><span>PMR</span></div>
+                        </div>
+                    </div>
+
+                    <div class="edu-step" data-r data-d="1">
+                        <div class="step-header">
+                            <div class="step-num step-num-2">02</div>
+                            <div class="step-connector"></div>
+                        </div>
+                        <div class="step-body">
+                            <div class="step-year">2022 – 2025</div>
+                            <h3>MAN 5 Kediri</h3>
+                            <p>+ Keterampilan Multimedia. Aktif jurnalistik & kepanitiaan.</p>
+                            <div class="step-tags"><span>Multimedia</span><span>Jurnalistik</span></div>
+                        </div>
+                    </div>
+
+                    <div class="edu-step edu-step-active" data-r data-d="2">
+                        <div class="step-header">
+                            <div class="step-num step-num-3">03</div>
+                        </div>
+                        <div class="step-body">
+                            <div class="step-year now-badge">2025 – Sekarang ✦</div>
+                            <h3>Politeknik Negeri Malang</h3>
+                            <p>(PSDKU Kediri) — Jurusan <strong>Manajemen Informatika</strong>, mahasiswi aktif yang mengembangkan kemampuan di bidang teknologi informasi dan sistem informasi.</p>
+                            <div class="step-tags"><span>Manajemen Informatika</span><span>Polinema</span><span>Aktif</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════ PENGALAMAN ══════ -->
+        <section id="pengalaman" class="page-sec page-alt">
+            <div class="page-wrap">
+                <div class="sec-label" data-r>
+                    <div class="label-line"></div><span>04</span>
+                    <div class="label-line"></div>
+                </div>
+                <h2 class="sec-h2" data-r data-d="1">Pengalaman <em>Organisasi</em></h2>
+
+                <!-- List style dengan numbered index -->
+                <div class="exp-numbered">
+
+                    <div class="en-item" data-r>
+                        <div class="en-idx">01</div>
+                        <div class="en-body">
+                            <div class="en-top">
+                                <div>
+                                    <h3>Ketua Divisi Media Sosial</h3>
+                                    <span class="en-sub">Ekstrakurikuler Jurnalistik · MAN 5 Kediri</span>
+                                </div>
+                                <span class="en-year">2022–2024</span>
+                            </div>
+                            <p>Memimpin divisi media sosial, mengelola konten dan strategi komunikasi digital sekolah secara konsisten.</p>
+                            <div class="en-tags"><span>Media Sosial</span><span>Leadership</span><span>Konten</span></div>
+                        </div>
+                    </div>
+
+                    <div class="en-item" data-r>
+                        <div class="en-idx">02</div>
+                        <div class="en-body">
+                            <div class="en-top">
+                                <div>
+                                    <h3>Wakil Ketua Panitia PJTD</h3>
+                                    <span class="en-sub">Kepanitiaan · MAN 5 Kediri</span>
+                                </div>
+                                <span class="en-year">2022–2024</span>
+                            </div>
+                            <p>Mengkoordinasikan anggota panitia dan memastikan seluruh rangkaian acara PJTD berjalan lancar.</p>
+                            <div class="en-tags"><span>Kepanitiaan</span><span>Koordinasi</span><span>Event</span></div>
+                        </div>
+                    </div>
+
+                    <div class="en-item" data-r>
+                        <div class="en-idx">03</div>
+                        <div class="en-body">
+                            <div class="en-top">
+                                <div>
+                                    <h3>Bendahara I Jurnalistik</h3>
+                                    <span class="en-sub">Ekstrakurikuler Jurnalistik · MAN 5 Kediri</span>
+                                </div>
+                                <span class="en-year">2022–2024</span>
+                            </div>
+                            <p>Mengelola keuangan ekstrakurikuler Jurnalistik secara transparan dan penuh tanggung jawab.</p>
+                            <div class="en-tags"><span>Keuangan</span><span>Jurnalistik</span></div>
+                        </div>
+                    </div>
+
+                    <div class="en-item" data-r>
+                        <div class="en-idx">04</div>
+                        <div class="en-body">
+                            <div class="en-top">
+                                <div>
+                                    <h3>Anggota Olimpiade Biologi</h3>
+                                    <span class="en-sub">Akademik · MAN 5 Kediri</span>
+                                </div>
+                                <span class="en-year">2022–2024</span>
+                            </div>
+                            <p>Berpartisipasi dalam olimpiade Biologi, menunjukkan minat di bidang sains dan kemampuan akademis.</p>
+                            <div class="en-tags"><span>Olimpiade</span><span>Biologi</span><span>Sains</span></div>
+                        </div>
+                    </div>
+
+                    <div class="en-item" data-r>
+                        <div class="en-idx">05</div>
+                        <div class="en-body">
+                            <div class="en-top">
+                                <div>
+                                    <h3>Anggota KIR &amp; PMR</h3>
+                                    <span class="en-sub">Organisasi · MTsN 5 Kediri</span>
+                                </div>
+                                <span class="en-year">2019–2020</span>
+                            </div>
+                            <p>Aktif di Kelompok Ilmiah Remaja dan Palang Merah Remaja, mengasah jiwa sosial dan keilmiahan sejak dini.</p>
+                            <div class="en-tags"><span>KIR</span><span>PMR</span><span>Sosial</span></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ══════ SERTIFIKASI ══════ -->
+        <section id="sertifikasi" class="page-sec">
+            <div class="page-wrap">
+                <div class="sec-label" data-r>
+                    <div class="label-line"></div><span>05</span>
+                    <div class="label-line"></div>
+                </div>
+                <h2 class="sec-h2" data-r data-d="1">Sertifikasi &amp; <em>Pencapaian</em></h2>
+
+                <div class="cert-showcase" data-r data-d="2">
+                    <div class="cert-left">
+                        <div class="cert-medal">
+                            <svg width="80" height="80" viewBox="0 0 80 80">
+                <circle cx="40" cy="40" r="38" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+                <circle cx="40" cy="40" r="28" fill="#1565c0"/>
+                <circle cx="40" cy="40" r="20" fill="#1976d2"/>
+                <text x="40" y="36" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="white">UKOM</text>
+                <text x="40" y="50" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="rgba(255,255,255,0.8)">2025</text>
+              </svg>
+                        </div>
+                        <div class="cert-badge-text">Sertifikat Resmi</div>
+                    </div>
+                    <div class="cert-right">
+                        <div class="cert-category">MAN 5 Kediri · 2025</div>
+                        <h3>Uji Kompetensi</h3>
+                        <h2>Digital Creative</h2>
+                        <p>Sertifikasi kompetensi resmi di bidang Digital Creative, membuktikan kemampuan dalam desain dan produksi konten digital secara profesional dan terstandar.</p>
+                        <div class="cert-chips">
+                            <span>Digital Creative</span>
+                            <span>Desain</span>
+                            <span>Multimedia</span>
+                            <span>Kompetensi</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ══════ KONTAK ══════ -->
+        <section id="kontak" class="page-sec page-alt">
+            <div class="page-wrap">
+                <div class="sec-label" data-r>
+                    <div class="label-line"></div><span>06</span>
+                    <div class="label-line"></div>
+                </div>
+                <h2 class="sec-h2" data-r data-d="1">Hubungi <em>Saya</em></h2>
+                <p class="sec-sub" data-r data-d="2">Terbuka untuk kolaborasi, diskusi proyek desain, atau sekadar menyapa!</p>
+
+                <div class="kontak-row">
+                    <a href="mailto:nabillakumalaputri@gmail.com" class="krow-card" data-r>
+                        <div class="krow-left">
+                            <div class="krow-ico">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#1565c0"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            </div>
+                            <div>
+                                <div class="krow-lbl">Email</div>
+                                <div class="krow-val">nabillakumalaputri@gmail.com</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="#1565c0"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+                    </a>
+
+                    <a href="tel:+628585694187" class="krow-card" data-r data-d="1">
+                        <div class="krow-left">
+                            <div class="krow-ico">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#1565c0"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                            </div>
+                            <div>
+                                <div class="krow-lbl">Telepon / WhatsApp</div>
+                                <div class="krow-val">+62-858-5694-1876</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="#1565c0"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+                    </a>
+
+                    <a href="https://instagram.com/nl.khz" target="_blank" rel="noopener" class="krow-card" data-r data-d="2">
+                        <div class="krow-left">
+                            <div class="krow-ico">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            </div>
+                            <div>
+                                <div class="krow-lbl">Instagram</div>
+                                <div class="krow-val">@nl.khz</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="#1565c0"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+                    </a>
+
+                    <div class="krow-card krow-loc" data-r data-d="3">
+                        <div class="krow-left">
+                            <div class="krow-ico">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            </div>
+                            <div>
+                                <div class="krow-lbl">Lokasi</div>
+                                <div class="krow-val">Jemekan, Ringinrejo, Kediri</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <div class="footer-wrap">
+                <div class="footer-left">
+                    <svg width="32" height="32" viewBox="0 0 38 38">
+            <rect width="38" height="38" rx="9" fill="#1565c0"/>
+            <text x="19" y="25" text-anchor="middle" font-family="DM Serif Display" font-size="15" fill="white">NK</text>
+          </svg>
+                    <span>Nabilla Kumala Putri</span>
+                </div>
+                <p>© 2026 Nabilla Kumala Putri · Dibuat dengan 💙</p>
+                <div class="footer-right">
+                    <a href="mailto:nabillakumalaputri@gmail.com">Email</a>
+                    <a href="https://instagram.com/nl.khz" target="_blank">Instagram</a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+    <!-- end main-content -->
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
